@@ -1,0 +1,10 @@
+PORTFOLIO ALTIZOU
+Ouvrir index.html dans le navigateur.
+
+Fichiers :
+- index.html : structure et textes
+- style.css  : design
+- script.js  : projets, compétences, technologies (tableaux PROJECTS, SKILLS, FAV en haut du fichier)
+
+Ajouter un lien de projet : dans script.js, remplir "demo" et/ou "code" du projet concerné.
+Hébergement gratuit : GitHub Pages ou Netlify (déposer le dossier).
